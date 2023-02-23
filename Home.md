@@ -2,9 +2,18 @@
 
 ## Monitoring efforts
 
-* Puget Sound Vital Signs
-* PSEMP
+* [Puget Sound Vital Signs](https://vitalsigns.pugetsoundinfo.wa.gov/)
+* [Puget Sound Metrics](https://www.nanoos.org/products/ps_metrics/home.php) (oceanographic dashboard with weekly updates relative to climatology)
+* [PSEMP](https://www.psp.wa.gov/PSEMP-overview.php)
+
 * Georgia Strait Alliance?
+
+**Observing systems:**
+* [OOI](https://oceanobservatories.org/) NSF
+  * Regional Cabled Array](https://interactiveoceans.washington.edu/about/regional-cabled-array/) off Oregon to Juan de Fuca plate boundaries
+* [IOOS](https://ioos.noaa.gov/) NOAA
+  * Northwest U.S. -- [NANOOS](https://ioos.noaa.gov/regions/nanoos/)
+* [ONC](https://www.oceannetworks.ca/)
 
 
 
