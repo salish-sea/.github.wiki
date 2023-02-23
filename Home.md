@@ -2,7 +2,7 @@
 
 ## Monitoring efforts
 
-* [Puget Sound Vital Signs](https://vitalsigns.pugetsoundinfo.wa.gov/)
+* [Puget Sound Vital Signs](https://vitalsigns.pugetsoundinfo.wa.gov/) (suites of indicators, updated annually)
 * [Puget Sound Metrics](https://www.nanoos.org/products/ps_metrics/home.php) (oceanographic dashboard with weekly updates relative to climatology)
 * [PSEMP](https://www.psp.wa.gov/PSEMP-overview.php)
 
