@@ -20,11 +20,16 @@
 
 * Hydrodynamic models
   * [LiveOcean](https://faculty.washington.edu/pmacc/LO/LiveOcean.html) (UW, Parker MacCready) [[Github account parkermac](https://github.com/parkermac?tab=repositories)]
-  * [Salish Sea model](https://ssmc-uw.org/) (Ecology/PNNL/UW-Tacoma, Tarang Khangaonkar, et al.)
+  * [Salish Sea model](https://ssmc-uw.org/) (Ecology/PNNL/UW-Tacoma, Tarang Khangaonkar, et al.) accounts for freshwater input from 68 rivers and pollutant fluxes from 99 outfalls
   * [SalishSeaCast NEMO Model](https://salishsea.eos.ubc.ca/nemo/) (UBC, Susan Allen, et al.) [[Github org SalishSeaCast](https://github.com/SalishSeaCast)]
 
 * Ecosystem models
   * [Atlantis Model for Puget Sound](https://hmorzaria.github.io/psatlantismodelupdates/)
+
+* Integrated models & frameworks
+  * [Puget Sound Integrated Modeling Framework](https://www.pugetsoundinstitute.org/about/pugetsoundmodeling/) launched in 2022 by PSI/UW to link the VELMA, SSM, and Atlantis model. This [intro video](https://www.youtube.com/watch?v=0LXSBUeBIo4) suggests that it includes an effort to incorporate a `human dimensions model` to predict human well-being from environmental outcomes (salmon, orcas, green-spaces) through metrics for health, economic vitality, & equity.
+
+
 
 ## Mapping efforts
 
