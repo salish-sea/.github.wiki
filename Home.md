@@ -24,7 +24,7 @@
   * [SalishSeaCast NEMO Model](https://salishsea.eos.ubc.ca/nemo/) (UBC, Susan Allen, et al.) [[Github org SalishSeaCast](https://github.com/SalishSeaCast)]
 
 * Ecosystem models
-  * [Atlantis Model for Puget Sound](https://hmorzaria.github.io/psatlantismodelupdates/) Hem Morzaria, based on Australian [general Atlantis Model](https://research.csiro.au/atlantis/)
+  * [Atlantis Model for Puget Sound](https://hmorzaria.github.io/psatlantismodelupdates/) Hem Morzaria, based on Australian [Atlantis Ecosystem Model Framework](https://research.csiro.au/atlantis/) [ [Azure set-up](https://github.com/hmorzaria/atlantis_azure) | [PS parameters repo](https://github.com/hmorzaria/psatlantismodel) | [NOAA tech memo](https://repository.library.noaa.gov/view/noaa/40463), April, 2022 ]
 
 * Integrated models & frameworks
   * [Puget Sound Integrated Modeling Framework](https://www.pugetsoundinstitute.org/about/pugetsoundmodeling/) launched in 2022 by PSI/UW to link [VELMA (land management)](https://www.epa.gov/water-research/visualizing-ecosystem-land-management-assessments-velma-model), Salish Sea (circulation), and Atlantis (ecosystem) models. This [intro video](https://www.youtube.com/watch?v=0LXSBUeBIo4) suggests that it includes an effort to incorporate a `human dimensions model` to predict human well-being from environmental outcomes (salmon, orcas, green-spaces) through metrics for health, economic vitality, & equity.
