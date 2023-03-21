@@ -34,7 +34,7 @@
 
 <img width="1410" alt="Screenshot 2023-03-21 at 11 31 38 AM" src="https://user-images.githubusercontent.com/14044595/226707961-45a5a803-3f92-4166-9a40-c7f8fec2ad22.png">
 
-  * Puget Sound Regional Council's Vision 2050 includes these plots past and projected human population (and jobs) -- 1970-2050:
+  * Puget Sound Regional Council's Vision 2050 (30y projection from 2020) includes this plot of past and projected human population (and jobs) for counties in "central Puget Sound"-- 1970-2050:
 
 <img width="1461" alt="Screenshot 2023-03-21 at 11 31 54 AM" src="https://user-images.githubusercontent.com/14044595/226707951-f032d5c0-1bdb-4bc9-a515-498b98ec0eb5.png">
 
