@@ -48,6 +48,9 @@
 ## Mapping efforts
 
 * Public sources of bathymetry data or map tiles?
+* Shoreline imagery
+  * [WA Dept. of Ecology aerial photographs](https://apps.ecology.wa.gov/shorephotoviewer/Map/ShorelinePhotoViewer)
+  * [Google street-view for Puget Sound](https://arcgis.earthviews.com/home.html) ([contact form](https://earthviews.net/contact-us/))
 
 
 ## More
