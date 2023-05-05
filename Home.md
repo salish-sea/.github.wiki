@@ -59,4 +59,7 @@
   * [The Salish Sea on Wikipedia](https://en.wikipedia.org/wiki/Salish_Sea)
   * [Salish Sea wiki](https://salishsearestoration.org/wiki/Welcome_to_Salish_Sea_Restoration)
   * [Puget Sound wiki](https://pugetsound.fandom.com/wiki/Special:AllPages) (fish and other species, general info)
+* Encyclopedias and Atlases
+  * [Encyclopedia of Puget Sound](https://www.eopugetsound.org/)
+  * [Salish Sea Atlas](https://wp.wwu.edu/salishseaatlas/)
 
