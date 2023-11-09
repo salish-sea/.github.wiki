@@ -23,6 +23,8 @@
   * [Salish Sea model](https://ssmc-uw.org/) (Ecology/PNNL/UW-Tacoma, Tarang Khangaonkar, et al.) accounts for freshwater input from 68 rivers and pollutant fluxes from 99 outfalls
   * [SalishSeaCast NEMO Model](https://salishsea.eos.ubc.ca/nemo/) (UBC, Susan Allen, et al.) [[Github org SalishSeaCast](https://github.com/SalishSeaCast)]
 
+See also [hydrodynamic and ecosystem model domain extents in the Acartia wiki](https://github.com/salish-sea/acartia/wiki/1.-Context-for-SSEMMI-&-Acartia#spatial-boundaries-related-to-acartia) (lat/lon bounds & images)
+
 * Ecosystem models
   * [Atlantis Model for Puget Sound](https://hmorzaria.github.io/psatlantismodelupdates/) Hem Morzaria, based on Australian [Atlantis Ecosystem Model Framework](https://research.csiro.au/atlantis/) [ [Azure set-up](https://github.com/hmorzaria/atlantis_azure) | [PS parameters repo](https://github.com/hmorzaria/psatlantismodel) | [NOAA tech memo](https://repository.library.noaa.gov/view/noaa/40463), April, 2022 ]
 
