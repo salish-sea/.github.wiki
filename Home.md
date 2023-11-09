@@ -35,7 +35,7 @@
     * Salish Sea region: 9 million in 2019
     * Puget Sound: ??
     * Central Puget Sound: 4.3 million in 2020
-  * Human population of the Salish Sea Region [GIS storymap](https://storymaps.arcgis.com/stories/05656372ce754061947d13840ba29393)([Salish Sea Atlas](https://wp.wwu.edu/salishseaatlas/), Aquila Flower, 2021) -- 1990-2030:
+  * Human population of the Salish Sea Region [GIS storymap](https://storymaps.arcgis.com/stories/05656372ce754061947d13840ba29393) ([Salish Sea Atlas](https://wp.wwu.edu/salishseaatlas/), Aquila Flower, 2021) -- 1990-2030:
 
 <img width="1461" alt="Screenshot 2023-03-21 at 11 31 54 AM" src="https://user-images.githubusercontent.com/14044595/226707951-f032d5c0-1bdb-4bc9-a515-498b98ec0eb5.png">
 
@@ -48,6 +48,7 @@
 ## Mapping efforts
 
 * Public sources of bathymetry data or map tiles?
+  * [Project card for trans-boundary open bathy search/creation](https://github.com/orgs/salish-sea/projects/3/views/1?pane=issue&itemId=44072961)
 * Shoreline imagery
   * [WA Dept. of Ecology aerial photographs](https://apps.ecology.wa.gov/shorephotoviewer/Map/ShorelinePhotoViewer)
   * [Google street-view for Puget Sound](https://arcgis.earthviews.com/home.html) ([contact form](https://earthviews.net/contact-us/))
