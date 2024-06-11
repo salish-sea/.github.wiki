@@ -19,9 +19,10 @@
 ## Modeling efforts
 
 * Hydrodynamic models
-  * [LiveOcean](https://faculty.washington.edu/pmacc/LO/LiveOcean.html) (UW, Parker MacCready) [[Github account parkermac](https://github.com/parkermac?tab=repositories)]
+  * [LiveOcean](https://faculty.washington.edu/pmacc/LO/LiveOcean.html) (UW, Parker MacCready) [Github account parkermac](https://github.com/parkermac?tab=repositories)]
   * [Salish Sea model](https://ssmc-uw.org/) (Ecology/PNNL/UW-Tacoma, Tarang Khangaonkar, et al.) accounts for freshwater input from 68 rivers and pollutant fluxes from 99 outfalls
-  * [SalishSeaCast NEMO Model](https://salishsea.eos.ubc.ca/nemo/) (UBC, Susan Allen, et al.) [[Github org SalishSeaCast](https://github.com/SalishSeaCast)]
+  * [SalishSeaCast NEMO Model](https://salishsea.eos.ubc.ca/nemo/) (UBC, Susan Allen, et al.) [Github org SalishSeaCast](https://github.com/SalishSeaCast)]
+  * [Ocean Connect](https://oceanconnect.ca/) (CIOOS Pacific and the Hakai Institute) [Data sources](https://oceanconnect.ca/docs/data_sources/)
 
 See also [hydrodynamic and ecosystem model domain extents in the Acartia wiki](https://github.com/salish-sea/acartia/wiki/1.-Context-for-SSEMMI-&-Acartia#spatial-boundaries-related-to-acartia) (lat/lon bounds & images)
 
