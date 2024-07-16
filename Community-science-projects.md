@@ -4,15 +4,17 @@ There is a growing community of scientists monitoring the Salish Sea, including 
 
 This list has a a primary emphasis on the uppermost trophic levels that include iconic cetacean species of the region, like orcas and baleen whales. Other community science networks focused on lower trophic levels will be added below (date TBD)...
 
-Whale sighting and hearing networks (north to south, live):
+## Whale sighting and hearing networks (north to south, live):
 
 * [Comox Valley Wildlife Sightings](https://www.facebook.com/Comoxvalleywildlifesightings) - Facebook (including regional chat groups)
 * [Saturna Island land-based whale watching](https://www.facebook.com/groups/saturnabulletinboard/) - Facebook classifieds and message - board community chat
 * [Sunshine Coast Whale and Dolphin Sightings](https://www.facebook.com/groups/1606406752957915/) - Facebook
 * [Howe Sound/Átl'ka7tsem Cetacean Sightings Group](https://www.facebook.com/groups/372308713726876/) - Facebook 
 * [Nanoose Whale Watch](https://www.facebook.com/groups/197720074821854/) - Facebook
+* [SIMRES hydrophone on Saturna Island](https://simres.ca/) - scroll down to live feed player
 * [Spyhopper](https://spyhopper.ca/) - visualization tool for community scientists, whale enthusiasts and researchers (with highest data density in Gulf Islands, Canada, as of 2024)
 * [Salish Sea Orca Squad](https://www.facebook.com/salishseaorcasquad/) - Instagram and Facebook (focus on Active Pass in Gulf Islands)
+* [Raincoast's web cam and hydrophone on North Pender](https://www.youtube.com/watch?v=v6YhBAIJqGM)
 * [Orca Behavior Institute](Orca Behavior Institute) - Facebook
 * [Whale Sightings in the San Juan Islands](https://www.facebook.com/groups/wssjis/) - Facebook Group
 * [Salish Sea Minke Whales](https://www.facebook.com/groups/387097245062618/) - Facebook
@@ -25,4 +27,4 @@ Whale sighting and hearing networks (north to south, live):
 * [Puget Sound Whale Sightings](https://www.facebook.com/groups/pugetsoundwhalesightings/) - Facebook
 * [Orcasound - Listen for Whales](https://www.facebook.com/OrcasoundApp) - Facebook Community (public)
 
-[Shared Google sheet with 2024 community science social network size estimates](https://docs.google.com/spreadsheets/d/1wmrwCBgh5HGhbMXMbEL2Qpyj63JviHy_CmIoqtIwQhU/edit?usp=sharing)
+## [Shared Google sheet with 2024 community science social network size estimates](https://docs.google.com/spreadsheets/d/1wmrwCBgh5HGhbMXMbEL2Qpyj63JviHy_CmIoqtIwQhU/edit?usp=sharing)
