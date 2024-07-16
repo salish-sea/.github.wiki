@@ -6,7 +6,7 @@ This list has a a primary emphasis on the uppermost trophic levels that include 
 
 Whale sighting and hearing networks (north to south, live):
 
-* [Comox Valley Wildlife Sightings]https://www.facebook.com/Comoxvalleywildlifesightings) - Facebook (including regional chat groups)
+* [Comox Valley Wildlife Sightings](https://www.facebook.com/Comoxvalleywildlifesightings) - Facebook (including regional chat groups)
 * [Saturna Island land-based whale watching](https://www.facebook.com/groups/saturnabulletinboard/) - Facebook classifieds and message - board community chat
 * [Sunshine Coast Whale and Dolphin Sightings](https://www.facebook.com/groups/1606406752957915/) - Facebook
 * [Howe Sound/Átl'ka7tsem Cetacean Sightings Group](https://www.facebook.com/groups/372308713726876/) - Facebook 
