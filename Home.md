@@ -55,12 +55,14 @@ See also [hydrodynamic and ecosystem model domain extents in the Acartia wiki](h
 
 ## Mapping efforts
 
-* Public sources of bathymetry data or map tiles?
+### Public sources of bathymetry data or map tiles?
   * [Project card for trans-boundary open bathy search/creation](https://github.com/orgs/salish-sea/projects/3/views/1?pane=issue&itemId=44072961)
-* Shoreline imagery
+
+### Shoreline imagery
   * [WA Dept. of Ecology aerial photographs](https://apps.ecology.wa.gov/shorephotoviewer/Map/ShorelinePhotoViewer)
   * [Google street-view for Puget Sound](https://arcgis.earthviews.com/home.html) ([contact form](https://earthviews.net/contact-us/))
-* Marine Protected Areas and other regulatory information
+
+### Marine Protected Areas and other regulatory information
   * [Canadian regulations regarding marine mammal approach](https://www.dfo-mpo.gc.ca/about-notre-sujet/publications/infographics-infographies/marine-mammals-regs-mammiferes-marins-eng.html)
   * [MERS boater laws and safety](https://mersociety.org/education/laws-boater-safety/)
   * [Be Whale Wise](https://www.bewhalewise.org/)
