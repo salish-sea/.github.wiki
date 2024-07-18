@@ -6,26 +6,38 @@ This list has a a primary emphasis on the uppermost trophic levels that include 
 
 ## Whale sighting and hearing networks (north to south, live):
 
+* [Campbell River Whale Spotters](https://www.facebook.com/groups/whalespotterscampbellriver/) - Facebook group and chat
 * [Comox Valley Wildlife Sightings](https://www.facebook.com/Comoxvalleywildlifesightings) - Facebook (including regional chat groups)
-* [Saturna Island land-based whale watching](https://www.facebook.com/groups/saturnabulletinboard/) - Facebook classifieds and message - board community chat
+* [Saturna Island land-based whale watching](https://www.facebook.com/groups/saturnabulletinboard/) - Facebook classifieds and message-board community chat
 * [Sunshine Coast Whale and Dolphin Sightings](https://www.facebook.com/groups/1606406752957915/) - Facebook
 * [Howe Sound/Átl'ka7tsem Cetacean Sightings Group](https://www.facebook.com/groups/372308713726876/) - Facebook 
 * [Nanoose Whale Watch](https://www.facebook.com/groups/197720074821854/) - Facebook
 * [SIMRES hydrophone on Saturna Island](https://simres.ca/) - scroll down to live feed player
 * [Spyhopper](https://spyhopper.ca/) - visualization tool for community scientists, whale enthusiasts and researchers (with highest data density in Gulf Islands, Canada, as of 2024)
 * [Salish Sea Orca Squad](https://www.facebook.com/salishseaorcasquad/) - Instagram and Facebook (focus on Active Pass in Gulf Islands)
+* [SGI (Southern Gulf Islands) Whale Sightings Network](https://www.facebook.com/groups/1872637799644563/)
+* [Whale Watch - Pender Island](https://www.facebook.com/groups/468064156906622/)
 * [Raincoast's web cam and hydrophone on North Pender](https://www.youtube.com/watch?v=v6YhBAIJqGM)
 * [Orca Behavior Institute](Orca Behavior Institute) - Facebook
 * [Whale Sightings in the San Juan Islands](https://www.facebook.com/groups/wssjis/) - Facebook Group
 * [Salish Sea Minke Whales](https://www.facebook.com/groups/387097245062618/) - Facebook
 * [Orca Network](https://www.facebook.com/OrcaNetwork) - Facebook Page (public)
 * [Orca Network Community Group](https://www.facebook.com/groups/564701038927716/) - Facebook Community (public)
+* [Victoria (Canada) Whale Sightings](https://www.facebook.com/groups/victoriawhalesightings/) - Facebook
+* [Victoria and Juan de Fuca Whale Reports](https://www.facebook.com/groups/1081248412514811/) - Facebook
 * [Sooke Whale Spotting](https://www.facebook.com/groups/1135339859818076/) - Facebook Group
 * [Whale Spotters of Otter Point & Sooke](https://www.facebook.com/groups/1647360595501586/) - Facebook Group
+* [Olympic Peninsula Whale Sightings](https://www.facebook.com/groups/626917128275720)  - Facebook
 * [Whidbey Island Whale Sightings](https://www.facebook.com/groups/964772888018717/) - Facebook
 * [Camano Whale Watch](https://www.facebook.com/groups/277742062670258/) - Facebook
+* [Port Susan Whale Watchers](https://www.facebook.com/groups/PortSusanWhaleWatchers/) - Facebook group and GroupMe chat
+* [Hat Island Whale Spotters](https://www.facebook.com/groups/341862039793490/) - Facebook (Usually only local people allowed)
 * [Puget Sound Whale Sightings](https://www.facebook.com/groups/pugetsoundwhalesightings/) - Facebook
 * [Orcasound - Listen for Whales](https://www.facebook.com/OrcasoundApp) - Facebook Community (public)
+
+
+
+
 
 ## Maps and statistics
 
