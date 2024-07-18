@@ -62,8 +62,9 @@ See also [hydrodynamic and ecosystem model domain extents in the Acartia wiki](h
   * [Google street-view for Puget Sound](https://arcgis.earthviews.com/home.html) ([contact form](https://earthviews.net/contact-us/))
 * Marine Protected Areas and other regulatory information
   * [Canadian regulations regarding marine mammal approach](https://www.dfo-mpo.gc.ca/about-notre-sujet/publications/infographics-infographies/marine-mammals-regs-mammiferes-marins-eng.html)
-  * [Be Whale Wise](https://www.bewhalewise.org/)
   * [MERS boater laws and safety](https://mersociety.org/education/laws-boater-safety/)
+  * [Be Whale Wise](https://www.bewhalewise.org/)
+  * [WDFW description of "No-go zone"](https://wdfw.wa.gov/fishing/locations/marine-areas/san-juan-islands) on west side of San Juan Island
   * [Quiet Sound](https://quietsound.org/admiralty-inlet-slowdown) (US slow down area in Puget Sound)
   * [ECHO](https://www.portvancouver.com/environmental-protection-at-the-port-of-vancouver/maintaining-healthy-ecosystems-throughout-our-jurisdiction/echo-program/projects/) (Canadian slow down areas and lateral offsets)
 
