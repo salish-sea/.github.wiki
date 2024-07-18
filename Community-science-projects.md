@@ -39,3 +39,6 @@ This list has a a primary emphasis on the uppermost trophic levels that include 
 
 * [Shared Google map of live acoustic assets within the SRKW range](https://www.google.com/maps/d/u/0/edit?hl=en&mid=1jAc74fEyRyznLXXP5Mpq3tk5daE&ll=48.31621554847581%2C-124.08545423449362&z=8)
 * [Shared Google sheet with 2024 community science social network size estimates](https://docs.google.com/spreadsheets/d/1wmrwCBgh5HGhbMXMbEL2Qpyj63JviHy_CmIoqtIwQhU/edit?usp=sharing)
+
+## Other community science projects in the Pacific Northwest
+[Pacific Northwest Citizen Science](https://pnwcitsci.org/) - maintained as a Github Page via this [open source repository](https://github.com/jmhulbert/pnwcitsci)
