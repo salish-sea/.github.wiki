@@ -6,11 +6,11 @@
 * [Puget Sound Vital Signs](https://vitalsigns.pugetsoundinfo.wa.gov/) (suites of indicators, updated annually)
 * [Puget Sound Metrics](https://www.nanoos.org/products/ps_metrics/home.php) (oceanographic dashboard with weekly updates relative to climatology)
 * [PSEMP](https://www.psp.wa.gov/PSEMP-overview.php)
-* [Community science initiatives]()
+* [Community science initiatives](https://github.com/salish-sea/.github/wiki/Community-science-projects#community-scientists-monitoring-the-salish-sea-in-near-real-time)
 
 ### Canada - BC monitoring
 * Georgia Strait Alliance?
-* [Community science initiatives]()
+* [Community science initiatives](https://github.com/salish-sea/.github/wiki/Community-science-projects#community-scientists-monitoring-the-salish-sea-in-near-real-time)
 
 ### Observing systems
 * [OOI](https://oceanobservatories.org/) NSF
