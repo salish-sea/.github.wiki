@@ -34,11 +34,20 @@ This list has a a primary emphasis on the uppermost trophic levels that include 
 * [Puget Sound Whale Sightings](https://www.facebook.com/groups/pugetsoundwhalesightings/) - Facebook
 * [Orcasound - Listen for Whales](https://www.facebook.com/OrcasoundApp) - Facebook Community (public)
 
+## Mobile apps (iOS and/or Android)
+
+1. [Whale Alert](https://whalealert.org)
+2. [iNaturalist]()
 
 ## Maps and statistics
 
+* [Acartia data map](https://acartia.io) -- latest 7 days of marine animal locations within the range of the SRKWs (N CA to SE AK)
+* [Orca-Salmon Dashboard](https://salmonorca.fly.dev/) -- parses SRKW location data from Acartia into J, K, and L pod tracks for different years
+* [Whale Aware](https://whaleaware.org/) - [interactive map of the Salish Sea region](https://geo.pointblue.org/whale-map/index.php?nms=sal) -- allows filtering by time and/or species.
 * [Shared Google map of live acoustic assets within the SRKW range](https://www.google.com/maps/d/u/0/edit?hl=en&mid=1jAc74fEyRyznLXXP5Mpq3tk5daE&ll=48.31621554847581%2C-124.08545423449362&z=8)
 * [Shared Google sheet with 2024 community science social network size estimates](https://docs.google.com/spreadsheets/d/1wmrwCBgh5HGhbMXMbEL2Qpyj63JviHy_CmIoqtIwQhU/edit?usp=sharing)
 
 ## Other community science projects in the Pacific Northwest
-[Pacific Northwest Citizen Science](https://pnwcitsci.org/) - maintained as a Github Page via this [open source repository](https://github.com/jmhulbert/pnwcitsci)
+* [Pacific Northwest Citizen Science](https://pnwcitsci.org/) - maintained as a Github Page via this [open source repository](https://github.com/jmhulbert/pnwcitsci)
+* [Happy Whale](https://happywhale.com/) and the [rapid ID tool](https://id.happywhale.com/identify)
+* [FinWave](https://finwave.io) - AI-assisted photo ID of Bigg's killer whales (and SRKWs?)
