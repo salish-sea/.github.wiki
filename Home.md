@@ -23,7 +23,7 @@
 ## Modeling efforts
 
 * Hydrodynamic models
-  * [LiveOcean](https://faculty.washington.edu/pmacc/LO/LiveOcean.html) (UW, Parker MacCready) [Github account parkermac](https://github.com/parkermac?tab=repositories)]
+  * [LiveOcean](https://faculty.washington.edu/pmacc/LO/LiveOcean.html) (UW, Parker MacCready) [Github account parkermac](https://github.com/parkermac?tab=repositories)
   * [Salish Sea model](https://ssmc-uw.org/) (Ecology/PNNL/UW-Tacoma, Tarang Khangaonkar, et al.) accounts for freshwater input from 68 rivers and pollutant fluxes from 99 outfalls
   * [SalishSeaCast NEMO Model](https://salishsea.eos.ubc.ca/nemo/) (UBC, Susan Allen, et al.) [Github org SalishSeaCast](https://github.com/SalishSeaCast)]
   * [SSCOFS model](https://tidesandcurrents.noaa.gov/ofs/dev/sscofs/sscofs_info.html) (NOAA; operational 2024)
