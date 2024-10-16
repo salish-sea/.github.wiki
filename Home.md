@@ -45,6 +45,7 @@ See also [hydrodynamic and ecosystem model domain extents in the Acartia wiki](h
 
 * Integrated models & frameworks
   * [Puget Sound Integrated Modeling Framework](https://www.pugetsoundinstitute.org/about/pugetsoundmodeling/) launched in 2022 by PSI/UW to link [VELMA (land management)](https://www.epa.gov/water-research/visualizing-ecosystem-land-management-assessments-velma-model), Salish Sea (circulation), and Atlantis (ecosystem) models. This [intro video](https://www.youtube.com/watch?v=0LXSBUeBIo4) suggests that it includes an effort to incorporate a `human dimensions model` to predict human well-being from environmental outcomes (salmon, orcas, green-spaces) through metrics for health, economic vitality, & equity.
+  * [European (Dutch, 2022) framework: noise impacts on marine mammals](https://www.noordzeeloket.nl/publish/pages/198641/kec-4-0-cumulative-effects-underwater-noise.pdf)
 
 * Human population status & growth models
   * Most current population estimates:
