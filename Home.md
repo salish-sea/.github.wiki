@@ -33,6 +33,9 @@ See also [hydrodynamic and ecosystem model domain extents in the Acartia wiki](h
 
 * Ecosystem models
   * [Atlantis Model for Puget Sound](https://hmorzaria.github.io/psatlantismodelupdates/) Hem Morzaria, based on Australian [Atlantis Ecosystem Model Framework](https://research.csiro.au/atlantis/) [ [Azure set-up](https://github.com/hmorzaria/atlantis_azure) | [PS parameters repo](https://github.com/hmorzaria/psatlantismodel) | [NOAA tech memo](https://repository.library.noaa.gov/view/noaa/40463), April, 2022 ]
+  * Strait of Georgia ecosystem model (Ecosim?)
+    * 2013: [Priekshot et al.](https://www.sciencedirect.com/science/article/abs/pii/S0079661113000621)
+    * 2019? [Strait of Georgia Ecosystem Research Initiative](https://www.dfo-mpo.gc.ca/science/oceanography-oceanographie/georgia-georgie/index-eng.html)
 
 * Movement models
   * HALLO forecast models for SRKW movement ([Teng-wei's current effort](https://orca.research.sfu.ca/applications/forecast-models/) (2024-25) | [Marine's web page](https://www.sfu.ca/~mrandon/SRKW_project.html) and [publication](https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.3718) (2022))
