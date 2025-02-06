@@ -22,7 +22,7 @@
 
 ## Modeling efforts
 
-* Hydrodynamic models
+### Hydrodynamic models
   * [LiveOcean](https://faculty.washington.edu/pmacc/LO/LiveOcean.html) (UW, Parker MacCready) [Github account parkermac](https://github.com/parkermac?tab=repositories)
   * [Salish Sea model](https://ssmc-uw.org/) (Ecology/PNNL/UW-Tacoma, Tarang Khangaonkar, et al.) accounts for freshwater input from 68 rivers and pollutant fluxes from 99 outfalls
   * [SalishSeaCast NEMO Model](https://salishsea.eos.ubc.ca/nemo/) (UBC, Susan Allen, et al.) [Github org SalishSeaCast](https://github.com/SalishSeaCast)
@@ -31,16 +31,26 @@
 
 See also [hydrodynamic and ecosystem model domain extents in the Acartia wiki](https://github.com/salish-sea/acartia/wiki/1.-Context-for-SSEMMI-&-Acartia#spatial-boundaries-related-to-acartia) (lat/lon bounds & images)
 
-* Ecosystem models
+### Ecosystem models
   * [Atlantis Model for Puget Sound](https://hmorzaria.github.io/psatlantismodelupdates/) Hem Morzaria, based on Australian [Atlantis Ecosystem Model Framework](https://research.csiro.au/atlantis/) (closed source) | [Azure set-up](https://github.com/hmorzaria/atlantis_azure) | [PS parameters repo](https://github.com/hmorzaria/psatlantismodel) | [NOAA tech memo](https://repository.library.noaa.gov/view/noaa/40463), April, 2022 ]
   * Strait of Georgia ecosystem model (EcoSim? open source?)
     * 2013: [Priekshot et al.](https://www.sciencedirect.com/science/article/abs/pii/S0079661113000621)
     * 2019? [Strait of Georgia Ecosystem Research Initiative](https://www.dfo-mpo.gc.ca/science/oceanography-oceanographie/georgia-georgie/index-eng.html)
 
-* Movement models
-  * HALLO forecast models for SRKW movement ([Teng-wei's current effort](https://orca.research.sfu.ca/applications/forecast-models/) (2024-25) | [Marine's web page](https://www.sfu.ca/~mrandon/SRKW_project.html) and [publication](https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.3718) (2022))
-  * Anything for humpbacks in the Salish Sea? (since they are most commonly struck within Puget Sound)
+### Animal movement models
 
+**Cetacean movement modeling**
+Whale "math" resources!
+
+1. [Salish Sea travel time spreadsheet]() (Google sheet; metric units; input any decimal speed in km/hr, but currently assumes 6-7 km/h for both SRKWs and Bigg's killer whales)
+2. [SpyHopper.ca](https://spyhopper.ca/) "Whale math" travel time tool (map layer; nautical units; input speed in knots with three choices: slow=3, ave.=4.5, or fast=6 [5.5, 8.3, 11.1 km/h, respectively])
+3. [HALLO project](https://orca.research.sfu.ca/)'s forecast models for SRKW movement ([Teng-wei's current effort](https://orca.research.sfu.ca/applications/forecast-models/) (2024-25) | [Marine Randone's web page](https://www.sfu.ca/~mrandon/SRKW_project.html) and [publication](https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.3718) (2022))
+
+* Other species?
+  * Anything for humpbacks in the Salish Sea? (since they are most commonly struck within Puget Sound)
+  * Harbor seals (e.g based on telemetry tag observations?)
+  * Porpoise distribution probability model based on zooplankton layers of the oceanographic models?
+ 
 * Habitat models
   * Humpback density surfaces from ERMA
   * Sounder gray whales?
@@ -68,13 +78,6 @@ See also [hydrodynamic and ecosystem model domain extents in the Acartia wiki](h
 
 
 ## Mapping efforts
-
-### Cetacean movement modeling
-Whale "math" resources!
-
-1. [Salish Sea travel time spreadsheet]() (Google sheet; metric units; input any decimal speed in km/hr, but currently assumes 6-7 km/h for both SRKWs and Bigg's killer whales)
-2. [SpyHopper.ca](https://spyhopper.ca/) "Whale math" travel time tool (map layer; nautical units; input speed in knots with three choices: slow=3, ave.=4.5, or fast=6 [5.5, 8.3, 11.1 km/h, respectively])
-3. [HALLO project](https://orca.research.sfu.ca/)'s SRKW movement models (v1: Marine Randone; v2 Teng-wei)
 
 ### Public sources of bathymetry data or map tiles?
   * [Project card for trans-boundary open bathy search/creation](https://github.com/orgs/salish-sea/projects/3/views/1?pane=issue&itemId=44072961)
