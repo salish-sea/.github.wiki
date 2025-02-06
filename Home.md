@@ -69,6 +69,13 @@ See also [hydrodynamic and ecosystem model domain extents in the Acartia wiki](h
 
 ## Mapping efforts
 
+### Cetacean movement modeling
+Whale "math" resources!
+
+1. [Salish Sea travel time spreadsheet]() (Google sheet; metric units; input any decimal speed in km/hr, but currently assumes 6-7 km/h for both SRKWs and Bigg's killer whales)
+2. [SpyHopper.ca](https://spyhopper.ca/) "Whale math" travel time tool (map layer; nautical units; input speed in knots with three choices: slow=3, ave.=4.5, or fast=6 [5.5, 8.3, 11.1 km/h, respectively])
+3. [HALLO project](https://orca.research.sfu.ca/)'s SRKW movement models (v1: Marine Randone; v2 Teng-wei)
+
 ### Public sources of bathymetry data or map tiles?
   * [Project card for trans-boundary open bathy search/creation](https://github.com/orgs/salish-sea/projects/3/views/1?pane=issue&itemId=44072961)
 
@@ -76,7 +83,7 @@ See also [hydrodynamic and ecosystem model domain extents in the Acartia wiki](h
   * [WA Dept. of Ecology aerial photographs](https://apps.ecology.wa.gov/shorephotoviewer/Map/ShorelinePhotoViewer)
   * [Google street-view for Puget Sound](https://arcgis.earthviews.com/home.html) ([contact form](https://earthviews.net/contact-us/))
 
-### Marine Protected Areas and other regulatory information
+### Marine Protected Areas & spatial regulatory information
   * [Canadian regulations regarding marine mammal approach](https://www.dfo-mpo.gc.ca/about-notre-sujet/publications/infographics-infographies/marine-mammals-regs-mammiferes-marins-eng.html)
   * [MERS boater laws and safety](https://mersociety.org/education/laws-boater-safety/)
   * [Be Whale Wise](https://www.bewhalewise.org/)
