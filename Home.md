@@ -43,7 +43,10 @@ See also [hydrodynamic and ecosystem model domain extents in the Acartia wiki](h
 Whale "math" resources!
 
 1. [Salish Sea travel time spreadsheet]() (Google sheet; metric units; input any decimal speed in km/hr, but currently assumes 6-7 km/h for both SRKWs and Bigg's killer whales)
+
 2. [SpyHopper.ca](https://spyhopper.ca/) "Whale math" travel time tool (map layer; nautical units; input speed in knots with three choices: slow=3, ave.=4.5, or fast=6 [5.5, 8.3, 11.1 km/h, respectively])
+![Screenshot 2025-02-06 at 1 00 08 PM](https://github.com/user-attachments/assets/4c92477b-534b-4a6c-864a-5fec9e96f56f)
+
 3. [HALLO project](https://orca.research.sfu.ca/)'s forecast models for SRKW movement ([Teng-wei's current effort](https://orca.research.sfu.ca/applications/forecast-models/) (2024-25) | [Marine Randone's web page](https://www.sfu.ca/~mrandon/SRKW_project.html) and [publication](https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.3718) (2022))
 
 * Other species?
