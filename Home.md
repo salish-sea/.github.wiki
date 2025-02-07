@@ -49,7 +49,7 @@ Whale "math" resources! These tools can help forecast how a cetacean may move th
 2. [SpyHopper.ca](https://spyhopper.ca/) "Whale math" travel time tool (map layer; nautical units; input speed in knots with three choices: slow=3, ave.=4.5, or fast=6 [5.5, 8.3, 11.1 km/h, respectively])
 ![Screenshot 2025-02-06 at 1 00 08 PM](https://github.com/user-attachments/assets/4c92477b-534b-4a6c-864a-5fec9e96f56f)
 
-3. [HALLO project](https://orca.research.sfu.ca/)'s forecast models for SRKW movement ([Teng-wei's current effort](https://orca.research.sfu.ca/applications/forecast-models/) (2024-25) | [Marine Randone's web page](https://www.sfu.ca/~mrandon/SRKW_project.html) and [publication](https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.3718) (2022))
+3. [HALLO project](https://orca.research.sfu.ca/)'s forecast models for SRKW movement (Peter Thompson in 2024-5; [Teng-wei Lin in 2023-25](https://orca.research.sfu.ca/applications/forecast-models/) (2024-25) | [Marine Randone's web page](https://www.sfu.ca/~mrandon/SRKW_project.html) and [publication](https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecy.3718) (2022))
 
 * Other species?
   * Anything for humpbacks in the Salish Sea? (since they are most commonly struck within Puget Sound)
