@@ -39,6 +39,45 @@ This list has a a primary emphasis on the uppermost trophic levels that include 
 1. [Whale Alert](https://whalealert.org)
 2. [iNaturalist]()
 
+
+## Marine animal identification resources
+
+### AI-assisted ID initiatives
+* [Happy Whale](https://happywhale.com/) and the [rapid ID tool](https://id.happywhale.com/identify)
+* [FinWave](https://finwave.io) - AI-assisted photo ID of Bigg's killer whales (and SRKWs?)
+* Wildbook?
+  * Flukebook?
+  * Seal codex (sealspotter)?
+
+### Resources for human ID efforts
+
+Based on Alisa's post to Facebook-based sighting network members:
+
+🐬SOUTHERN RESIDENT ORCAS/ KILLER WHALES (SRKW) (fish-eating type): 
+[Center for Whale Research](https://www.whaleresearch.com/) (included w/member subscription which supports their research)
+
+🐬BIGG’S/TRANSIENT ORCAS/KILLER WHALES (mammal-eating type)
+
+DFO [Bigg’s/Transient killer whales ID catalogue](https://www.researchgate.net/publication/334655671_Photo-identification_Catalogue_Population_Status_and_Distribution_of_Bigg's_Killer_Whales_known_from_Coastal_Waters_of_British_Columbia_Canada) 2019 - Free. Still very useful for older whales, but is outdated.
+
+🐋 HUMPBACK WHALE ID guides/resources:
+[Happy Whale](https://happywhale.com/home)
+
+Humpback Whales of the Salish Sea
+Two versions for purchase at:
+- [https://www.salishseahumpbacks.com/publications](https://www.salishseahumpbacks.com/publications)
+- [Marine Education Research Society](https://mersocietybc.square.site/product/MERSHWcatalogue/30?cp=true&sa=true&sbp=false&q=false)
+
+🐳 GRAY WHALE Guide:
+Gray Whales (North Puget Sound grays or “Sounders”)
+Collaboration between Cascadia Research Collective & Orca Network
+[https://www.orcanetwork.org/webshop/p/a-guide-to-the-gray-whales-of-north-puget-sound-the-sounders-1](https://www.orcanetwork.org/webshop/p/a-guide-to-the-gray-whales-of-north-puget-sound-the-sounders-1)
+
+[Cascadia Research Collective 2020 Guide](https://cascadiaresearch.org/files/2019-Cascadia-Field-Guide-Northern-Puget-Sound-gray-whales.pdf) (PDF, free)
+
+[More info on NPS grays](https://cascadiaresearch.org/project/north-puget-sound-gray-whale-photo-id-and-feeding-study/)
+
+
 ## Maps and statistics
 
 * [Acartia data map](https://acartia.io) -- latest 7 days of marine animal locations within the range of the SRKWs (N CA to SE AK)
@@ -47,7 +86,6 @@ This list has a a primary emphasis on the uppermost trophic levels that include 
 * [Shared Google map of live acoustic assets within the SRKW range](https://www.google.com/maps/d/u/0/edit?hl=en&mid=1jAc74fEyRyznLXXP5Mpq3tk5daE&ll=48.31621554847581%2C-124.08545423449362&z=8)
 * [Shared Google sheet with 2024 community science social network size estimates](https://docs.google.com/spreadsheets/d/1wmrwCBgh5HGhbMXMbEL2Qpyj63JviHy_CmIoqtIwQhU/edit?usp=sharing)
 
+
 ## Other community science projects in the Pacific Northwest
 * [Pacific Northwest Citizen Science](https://pnwcitsci.org/) - maintained as a Github Page via this [open source repository](https://github.com/jmhulbert/pnwcitsci)
-* [Happy Whale](https://happywhale.com/) and the [rapid ID tool](https://id.happywhale.com/identify)
-* [FinWave](https://finwave.io) - AI-assisted photo ID of Bigg's killer whales (and SRKWs?)
