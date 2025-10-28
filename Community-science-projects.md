@@ -58,6 +58,7 @@ Based on Alisa Lemire Brooke's 2024 post to Facebook-based sighting network memb
 1. [Center for Whale Research photo ID catalog](https://www.whaleresearch.com/orca-id) (included w/member subscription which supports their research; 2023 version is most-recent in Oct 2025...)
 2. SRKW health database?
 3. SRKW taxonomy within finwave.io?
+4. [J pod eye patch guide](https://www.orcaconservancy.org/eye-patch-guide) (free digital copy from Orca Conservancy, or printed via their online shop)
 
 #### BIGG’S KILLER WHALES / TRANSIENT ORCAS (mammal-eating type)
 
