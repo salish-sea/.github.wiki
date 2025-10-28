@@ -51,32 +51,39 @@ This list has a a primary emphasis on the uppermost trophic levels that include 
 
 ### Resources for human ID efforts
 
-Based on Alisa's post to Facebook-based sighting network members:
+Based on Alisa Lemire Brooke's 2024 post to Facebook-based sighting network members, with additions from PSEMP Marine Mammal Work Group members. Within each sub/species section, listed first are the most "authoritative" sources -- those most-often used by a majority of Salish Sea community scientists.
 
-🐬SOUTHERN RESIDENT ORCAS/ KILLER WHALES (SRKW) (fish-eating type): 
-[Center for Whale Research](https://www.whaleresearch.com/) (included w/member subscription which supports their research)
+#### SOUTHERN RESIDENT KILLER WHALES / ORCAS (SRKW) (fish-eating type):
+ 
+1. [Center for Whale Research photo ID catalog](https://www.whaleresearch.com/orca-id) (included w/member subscription which supports their research; 2023 version is most-recent in Oct 2025...)
+2. SRKW health database?
+3. SRKW taxonomy within finwave.io?
 
-🐬BIGG’S/TRANSIENT ORCAS/KILLER WHALES (mammal-eating type)
+#### BIGG’S KILLER WHALES / TRANSIENT ORCAS (mammal-eating type)
 
-DFO [Bigg’s/Transient killer whales ID catalogue](https://www.researchgate.net/publication/334655671_Photo-identification_Catalogue_Population_Status_and_Distribution_of_Bigg's_Killer_Whales_known_from_Coastal_Waters_of_British_Columbia_Canada) 2019 - Free. Still very useful for older whales, but is outdated.
+1. finwave.io (JSON file, updated whenever there are deaths or births? API access with a current JSON response?)
+2. DFO [Bigg’s/Transient killer whales ID catalogue](https://www.researchgate.net/publication/334655671_Photo-identification_Catalogue_Population_Status_and_Distribution_of_Bigg's_Killer_Whales_known_from_Coastal_Waters_of_British_Columbia_Canada) 2019 - Free. Still very useful for older whales, but is outdated.
 
-🐋 HUMPBACK WHALE ID guides/resources:
-[Happy Whale](https://happywhale.com/home)
+#### HUMPBACK WHALE ID guides/resources:
 
-Humpback Whales of the Salish Sea
-Two versions for purchase at:
-- [https://www.salishseahumpbacks.com/publications](https://www.salishseahumpbacks.com/publications)
-- [Marine Education Research Society](https://mersocietybc.square.site/product/MERSHWcatalogue/30?cp=true&sa=true&sbp=false&q=false)
+1. [Happy Whale](https://happywhale.com/home)
+2. Humpback Whales of the Salish Sea. Two versions for purchase at:
+  2.1 [https://www.salishseahumpbacks.com/publications](https://www.salishseahumpbacks.com/publications)
+  2.2 [Marine Education Research Society](https://mersocietybc.square.site/product/MERSHWcatalogue/30?cp=true&sa=true&sbp=false&q=false)
 
-🐳 GRAY WHALE Guide:
-Gray Whales (North Puget Sound grays or “Sounders”)
-Collaboration between Cascadia Research Collective & Orca Network
-[https://www.orcanetwork.org/webshop/p/a-guide-to-the-gray-whales-of-north-puget-sound-the-sounders-1](https://www.orcanetwork.org/webshop/p/a-guide-to-the-gray-whales-of-north-puget-sound-the-sounders-1)
+#### GRAY WHALE Guide:
 
-[Cascadia Research Collective 2020 Guide](https://cascadiaresearch.org/files/2019-Cascadia-Field-Guide-Northern-Puget-Sound-gray-whales.pdf) (PDF, free)
+1. Gray Whales (North Puget Sound grays or “Sounders”). Collaboration between Cascadia Research Collective & Orca Network
+  1.1 [https://www.orcanetwork.org/webshop/p/a-guide-to-the-gray-whales-of-north-puget-sound-the-sounders-1]
+  1.2 [Cascadia Research Collective 2020 Guide](https://cascadiaresearch.org/files/2019-Cascadia-Field-Guide-Northern-Puget-Sound-gray-whales.pdf) (PDF, free)
 
 [More info on NPS grays](https://cascadiaresearch.org/project/north-puget-sound-gray-whale-photo-id-and-feeding-study/)
 
+#### MINKE WHALE guide?
+1. Ask Frankie Robertson of Northeast Pacific minke whale project for unpublished guidance (cited [here](https://www.eopugetsound.org/articles/minke-whales))
+
+#### HARBOR PORPOISE
+1. Ask Cindy Elliser of Pacific Mammal Research (PacMam)
 
 ## Maps and statistics
 
