@@ -62,7 +62,8 @@ Based on Alisa Lemire Brooke's 2024 post to Facebook-based sighting network memb
 #### BIGG’S KILLER WHALES / TRANSIENT ORCAS (mammal-eating type)
 
 1. finwave.io (JSON file, updated whenever there are deaths or births? API access with a current JSON response?)
-2. DFO [Bigg’s/Transient killer whales ID catalogue](https://www.researchgate.net/publication/334655671_Photo-identification_Catalogue_Population_Status_and_Distribution_of_Bigg's_Killer_Whales_known_from_Coastal_Waters_of_British_Columbia_Canada) 2019 - Free. Still very useful for older whales, but is outdated.
+2. [Bigg's nickname Google spreadsheet](https://docs.google.com/spreadsheets/d/1fj3sA2R8LGw68-Rxb0dL6jwTKkc4AkhGKuk-jt9zmis/edit?gid=0#gid=0)
+3. DFO [Bigg’s/Transient killer whales ID catalogue](https://www.researchgate.net/publication/334655671_Photo-identification_Catalogue_Population_Status_and_Distribution_of_Bigg's_Killer_Whales_known_from_Coastal_Waters_of_British_Columbia_Canada) 2019 - Free. Still very useful for older whales, but outdated.
 
 #### HUMPBACK WHALE ID guides/resources:
 
