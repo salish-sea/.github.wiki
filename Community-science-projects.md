@@ -76,7 +76,9 @@ Based on Alisa Lemire Brooke's 2024 post to Facebook-based sighting network memb
 #### GRAY WHALE Guide:
 
 1. Gray Whales (North Puget Sound grays or “Sounders”). Collaboration between Cascadia Research Collective & Orca Network
+
   1.1 [Guide to the Gray Whales of North Puget Sound "The Sounders"](https://www.orcanetwork.org/webshop/p/a-guide-to-the-gray-whales-of-north-puget-sound-the-sounders-1), updated 2024
+
   1.2 [Cascadia Research Collective 2020 Guide](https://cascadiaresearch.org/files/2019-Cascadia-Field-Guide-Northern-Puget-Sound-gray-whales.pdf) (PDF, free)
 
 [More info on NPS grays](https://cascadiaresearch.org/project/north-puget-sound-gray-whale-photo-id-and-feeding-study/)
