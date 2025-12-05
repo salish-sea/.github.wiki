@@ -73,6 +73,9 @@ Based on Alisa Lemire Brooke's 2024 post to Facebook-based sighting network memb
 2. Humpback Whales of the Salish Sea. Two versions for purchase at:
   2.1 [https://www.salishseahumpbacks.com/publications](https://www.salishseahumpbacks.com/publications)
   2.2 [Marine Education Research Society](https://mersocietybc.square.site/product/MERSHWcatalogue/30?cp=true&sa=true&sbp=false&q=false)
+3. Keta catalogs
+  3.1 [Southern Salish Sea](https://www.ketacoastalconservation.org/keta-catalogue-the-salish-sea); 216 individuals in spring 2025 edition; project coordinators are Val Watson & Cheyenne Brewster
+  3.2 [BC-wide](https://www.ketacoastalconservation.org/province-wide-humpback-catalogue); project coordinator is Ashley Keegan
 
 #### GRAY WHALE Guide:
 
