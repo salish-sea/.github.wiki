@@ -67,7 +67,7 @@ Based on Alisa Lemire Brooke's 2024 post to Facebook-based sighting network memb
 3. DFO [Bigg’s/Transient killer whales ID catalogue](https://www.researchgate.net/publication/334655671_Photo-identification_Catalogue_Population_Status_and_Distribution_of_Bigg's_Killer_Whales_known_from_Coastal_Waters_of_British_Columbia_Canada) 2019 - Free. Still very useful for older whales, but outdated -- published in 2019 by Jared Towers, Gary Sutton, Tasli Shaw, Mark Malleson, Dena Matkin, Brian Gisborne, John Forde, Dave Ellifrit, Graeme Ellis, John Ford, and Thomas Doniol-Valcroze.
 
 
-#### HUMPBACK WHALE ID guides/resources:
+#### HUMPBACK WHALES
 
 1. [Happy Whale](https://happywhale.com/home)
 2. Humpback Whales of the Salish Sea. Two versions for purchase at:
@@ -77,7 +77,7 @@ Based on Alisa Lemire Brooke's 2024 post to Facebook-based sighting network memb
   3.1 [Southern Salish Sea](https://www.ketacoastalconservation.org/keta-catalogue-the-salish-sea); 216 individuals in spring 2025 edition; project coordinators are Val Watson & Cheyenne Brewster
   3.2 [BC-wide](https://www.ketacoastalconservation.org/province-wide-humpback-catalogue); project coordinator is Ashley Keegan
 
-#### GRAY WHALE Guide:
+#### GRAY WHALES
 
 1. Gray Whales (North Puget Sound grays or “Sounders”). Collaboration between Cascadia Research Collective & Orca Network
     1. [Guide to the Gray Whales of North Puget Sound "The Sounders"](https://www.orcanetwork.org/webshop/p/a-guide-to-the-gray-whales-of-north-puget-sound-the-sounders-1), updated 2024
@@ -85,7 +85,7 @@ Based on Alisa Lemire Brooke's 2024 post to Facebook-based sighting network memb
 
 [More info on NPS grays](https://cascadiaresearch.org/project/north-puget-sound-gray-whale-photo-id-and-feeding-study/)
 
-#### MINKE WHALE guide?
+#### MINKE WHALES
 1. Ask Frankie Robertson of Northeast Pacific minke whale project for unpublished guidance (cited [here](https://www.eopugetsound.org/articles/minke-whales))
 
 #### HARBOR PORPOISE
