@@ -51,7 +51,7 @@ This list has a a primary emphasis on the uppermost trophic levels that include 
 
 ### Resources for human ID efforts
 
-Based on Alisa Lemire Brooke's 2024 post to Facebook-based sighting network members, with additions from PSEMP Marine Mammal Work Group members. Within each sub/species section, listed first are the most "authoritative" sources -- those most-often used by a majority of Salish Sea community scientists.
+[Photo identification of whales has a long history](https://hakaimagazine.com/features/whales-through-new-lens/) (Hoyt, 2015) and increasing application to Salish Sea species. The list of ID resources below is based on Alisa Lemire Brooke's 2024 post to Facebook-based sighting network members, with additions from PSEMP Marine Mammal Work Group members, and other sources. Within each sub/species section, listed first are the most "authoritative" sources -- those most-often used by a majority of Salish Sea community scientists.
 
 #### SOUTHERN RESIDENT KILLER WHALES / ORCAS (SRKW) (fish-eating type):
  
@@ -76,6 +76,8 @@ Based on Alisa Lemire Brooke's 2024 post to Facebook-based sighting network memb
 3. Keta catalogs
   3.1 [Southern Salish Sea](https://www.ketacoastalconservation.org/keta-catalogue-the-salish-sea); 216 individuals in spring 2025 edition; project coordinators are Val Watson & Cheyenne Brewster
   3.2 [BC-wide](https://www.ketacoastalconservation.org/province-wide-humpback-catalogue); project coordinator is Ashley Keegan
+4. Beyond the Salish Sea
+  4.1 [Clayoquot Sound](https://clayoquotwhales.ca/category/humpback-whales/)
 
 #### GRAY WHALES
 
