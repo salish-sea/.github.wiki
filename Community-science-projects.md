@@ -93,6 +93,46 @@ This list has a a primary emphasis on the uppermost trophic levels that include 
 #### HARBOR PORPOISE
 1. Ask Cindy Elliser of Pacific Mammal Research (PacMam)
 
+
+### Technology+ for human ID efforts
+
+These public Facebook posts from Orca Network may be helpful for community scientists looking to find a camera, telescope, or binoculars for improving their observations. Eventually, we should turn these into more focused link lists or guidance that's updated as technology evolves...
+
+#### Binocular & spotting scope recommendations:
+
+[www.facebook.com/groups/564701038927716/posts/709205447810607/](https://www.facebook.com/groups/564701038927716/posts/709205447810607/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+[www.facebook.com/groups/564701038927716/posts/829638399100644/](https://www.facebook.com/groups/564701038927716/posts/829638399100644/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+[www.facebook.com/groups/564701038927716/posts/769491475115337/](https://www.facebook.com/groups/564701038927716/posts/769491475115337/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+[www.facebook.com/groups/564701038927716/posts/822244446506706/](https://www.facebook.com/groups/564701038927716/posts/822244446506706/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+[www.facebook.com/groups/564701038927716/posts/892707642793719/](https://www.facebook.com/groups/564701038927716/posts/892707642793719/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+[www.facebook.com/groups/564701038927716/posts/892431696154647/](https://www.facebook.com/groups/564701038927716/posts/892431696154647/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+[www.facebook.com/groups/564701038927716/posts/961213689276447/](https://www.facebook.com/groups/564701038927716/posts/961213689276447/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+
+    [5w](https://www.facebook.com/groups/564701038927716/posts/1189915706406243/?comment_id=1189926939738453&__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+
+[Orca Network](https://www.facebook.com/groups/564701038927716/user/100069995509782/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+
+#### Camera & lens recommendations:
+
+[www.facebook.com/groups/564701038927716/posts/728198539244631/](https://www.facebook.com/groups/564701038927716/posts/728198539244631/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+[www.facebook.com/groups/564701038927716/posts/757246999673118/](https://www.facebook.com/groups/564701038927716/posts/757246999673118/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+[www.facebook.com/groups/564701038927716/posts/672443058153513/](https://www.facebook.com/groups/564701038927716/posts/672443058153513/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+[www.facebook.com/groups/564701038927716/posts/682572670473885/](https://www.facebook.com/groups/564701038927716/posts/682572670473885/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+[www.facebook.com/groups/564701038927716/posts/1101303358600812/](https://www.facebook.com/groups/564701038927716/posts/1101303358600812/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+
+    [5w](https://www.facebook.com/groups/564701038927716/posts/1189915706406243/?comment_id=1189927023071778&__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+
+
+[Orca Network](https://www.facebook.com/groups/564701038927716/user/100069995509782/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+
+#### Book & movie recommendations:
+
+[www.facebook.com/groups/564701038927716/posts/877589867638830/](https://www.facebook.com/groups/564701038927716/posts/877589867638830/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+[www.facebook.com/groups/564701038927716/posts/835341855196965/](https://www.facebook.com/groups/564701038927716/posts/835341855196965/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+[www.facebook.com/groups/564701038927716/posts/682446827153136/](https://www.facebook.com/groups/564701038927716/posts/682446827153136/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+[www.facebook.com/groups/564701038927716/posts/789605493103935/](https://www.facebook.com/groups/564701038927716/posts/789605493103935/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+[www.facebook.com/groups/564701038927716/posts/844305997633884/](https://www.facebook.com/groups/564701038927716/posts/844305997633884/?__cft__[0]=AZZdBxk4Jja1qwL_TwoDE_PtvkFkMZe0Bkgy8XLjHJfzxKymu-bo2Vdt1lEKg60gMqCFnrccxO7OPB_qGEDwpd1hstyAkzM597mjsMnL69NHsv6wodVgkbbMBSTorP8FxJ8tkdv5HW6um2RSEmFxakJujVmY2nET0D9-8_ggZIqQ_A&__tn__=R]-R)
+
 ## Maps and statistics
 
 * [Acartia data map](https://acartia.io) -- latest 7 days of marine animal locations within the range of the SRKWs (N CA to SE AK)
